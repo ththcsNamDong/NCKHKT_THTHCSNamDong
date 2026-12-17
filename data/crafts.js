@@ -45,7 +45,20 @@ window.DATA_CRAFTS = [
         tieuDe: "Chọn và khai thác tre, luồng nguyên liệu",
         moTa:
           "Người làm nghề vào rừng chọn những cây luồng hoặc tre đủ tuổi, thân thẳng, cật dày. Sau khi khai thác, thân cây được vận chuyển về hộ gia đình để sơ chế.",
-        images: []
+        images: [
+          {
+            url: "assets/images/luongbuoc1anh1.JPG",
+            caption: "Vận chuyển cây luồng nguyên liệu sau khi khai thác về cơ sở"
+          },
+          {
+            url: "assets/images/luongbuoc1anh2.JPG",
+            caption: "Bãi tập kết nguyên liệu tre, luồng tại sân xưởng"
+          },
+          {
+            url: "assets/images/luongbuoc1anh3.JPG",
+            caption: "Chọn lọc và xếp gọn thân luồng tươi đủ tuổi trước khi sơ chế"
+          }
+        ]
       },
       {
         id: "dua-b2",
@@ -53,7 +66,12 @@ window.DATA_CRAFTS = [
         tieuDe: "Cắt khúc theo chiều dài tiêu chuẩn",
         moTa:
           "Thân tre, luồng được cưa thành từng đoạn đều nhau (thường từ 24 cm đến 27 cm cho đũa ăn cơm, hoặc dài hơn cho đũa nấu) và loại bỏ phần mắt gồ ghề.",
-        images: []
+        images: [
+          {
+            url: "assets/images/luongbuoc2.JPG",
+            caption: "Cắt cây luồng thành từng khúc đều nhau theo chiều dài tiêu chuẩn"
+          }
+        ]
       },
       {
         id: "dua-b3",
@@ -61,7 +79,12 @@ window.DATA_CRAFTS = [
         tieuDe: "Chẻ thanh và tách phần cật",
         moTa:
           "Các khúc luồng được chẻ nhỏ thành từng thanh vuông đều nhau. Người thợ ưu tiên giữ phần cật ngoài cứng chắc để đôi đũa bền đẹp theo thời gian.",
-        images: []
+        images: [
+          {
+            url: "assets/images/luongbuoc3.JPG",
+            caption: "Chẻ các khúc luồng thành từng thanh đều nhau để chuẩn bị chuốt đũa"
+          }
+        ]
       },
       {
         id: "dua-b4",
@@ -69,7 +92,12 @@ window.DATA_CRAFTS = [
         tieuDe: "Vót, chuốt tạo dáng tròn đều",
         moTa:
           "Thanh tre được vót tay hoặc chuốt cẩn thận: đầu cầm vừa vặn, đầu gắp thon gọn dần, bề mặt nhẵn mịn không còn dăm xước.",
-        images: []
+        images: [
+          {
+            url: "assets/images/luongbuoc4.JPG",
+            caption: "Chuốt và bào mịn các thanh luồng tạo dáng đũa đồng đều"
+          }
+        ]
       },
       {
         id: "dua-b5",
@@ -77,7 +105,12 @@ window.DATA_CRAFTS = [
         tieuDe: "Phơi nắng hoặc sấy khô tự nhiên",
         moTa:
           "Đũa sau khi vót được rải đều phơi dưới nắng tự nhiên (hoặc sấy nhiệt vừa phải) để rút hết hơi ẩm bên trong, giúp đũa cứng cáp và hạn chế nấm mốc.",
-        images: []
+        images: [
+          {
+            url: "assets/images/luongbuoc5.jpg",
+            caption: "Xếp và phơi các bó nan đũa dưới nắng tự nhiên trước khi hoàn thiện"
+          }
+        ]
       },
       {
         id: "dua-b6",

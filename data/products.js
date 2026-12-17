@@ -60,7 +60,7 @@ window.DATA_PRODUCTS = [
   {
     id: "sp-ro-ra",
     craftId: "dan-lat",
-    artisanId: "ho-04",
+    artisanId: "ho-03",
     tenSanPham: "Sản phẩm rổ, rá",
     chatLieu: "Nan tre cật, nan giang vót mỏng và vành cạp mây rừng",
     dacDiem: "Rổ đan lóng thoáng thoát nước nhanh; rá đan nan nhỏ khít đều không lọt hạt gạo; vành cạp dày giữ dáng tròn bền bỉ.",

@@ -27,20 +27,6 @@ window.DATA_ARTISANS = [
     anhDaiDien: ""
   },
   {
-    id: "ho-02",
-    craftId: "dua-tre-luong",
-    tenNgheNhan: "Cơ sở vót đũa luồng mẫu số 2",
-    thonBan: "Khu vực Nam Động, xã Thiên Phủ",
-    kinhNghiem: "Hơn 10 năm kinh nghiệm",
-    lat: 20.3694,
-    lng: 105.0618,
-    laToaDoMau: true,
-    cauChuyen:
-      "Cơ sở chuyên sơ chế cây luồng già thành các dòng đũa ăn cơm và đũa bếp thủ công, kết hợp chia sẻ kinh nghiệm chọn luồng cho thanh niên trong thôn.",
-    soDienThoai: "Đang cập nhật",
-    anhDaiDien: ""
-  },
-  {
     id: "ho-03",
     craftId: "dan-lat",
     tenNgheNhan: "Nghệ nhân đan gùi mẫu số 1",
@@ -51,20 +37,6 @@ window.DATA_ARTISANS = [
     laToaDoMau: true,
     cauChuyen:
       "Học nghề đan từ cha ông từ thuở thiếu niên, nghệ nhân có thể chẻ nan cực đều bằng tay và đan hoàn chỉnh những chiếc gùi đeo lưng chắc chắn, hoa văn truyền thống tinh tế.",
-    soDienThoai: "Đang cập nhật",
-    anhDaiDien: ""
-  },
-  {
-    id: "ho-04",
-    craftId: "dan-lat",
-    tenNgheNhan: "Hộ đan rổ, rá truyền thống mẫu số 2",
-    thonBan: "Khu vực Nam Động, xã Thiên Phủ",
-    kinhNghiem: "Hơn 20 năm làm nghề",
-    lat: 20.3676,
-    lng: 105.0536,
-    laToaDoMau: true,
-    cauChuyen:
-      "Chuyên đan các sản phẩm phục vụ bếp núc hằng ngày như rổ tre, rá vo gạo và nia phơi nông sản. Sản phẩm được cạp vành mây kỹ lưỡng nên dùng bền nhiều năm.",
     soDienThoai: "Đang cập nhật",
     anhDaiDien: ""
   }
