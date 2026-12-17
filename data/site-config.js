@@ -30,7 +30,7 @@ window.SITE_CONFIG = {
 
   // Đường dẫn ảnh bìa trang chủ và ảnh hoạt động nhóm (để rỗng "" sẽ hiện khung chờ ảnh đẹp)
   // Ví dụ khi có ảnh: "assets/images/anh_bia_nam_dong.jpg"
-  anhBiaTrangChu: "",
+  anhBiaTrangChu: "assets/images/anhbiatrangchu.jpg",
   moTaAnhBia: "Khung cảnh quê hương Nam Động – xã Thiên Phủ với rừng tre, luồng và nghề thủ công truyền thống",
 
   // Cấu hình video quảng bá sản phẩm & nghề truyền thống hiển thị trên Trang chủ
@@ -54,7 +54,17 @@ window.SITE_CONFIG = {
 
   // Danh sách ảnh hoạt động khảo sát của nhóm học sinh (hiển thị ở trang Giới thiệu)
   anhHoatDongNhom: [
-    // Ví dụ khi có ảnh, bỏ dấu // ở dòng dưới và sửa tên tệp:
-    // { url: "assets/images/nhom_khao_sat_01.jpg", caption: "Nhóm học sinh khảo sát hộ làm đũa luồng" }
+    {
+      url: "assets/images/khaosatcuahocsinh.jpg",
+      caption: "Nhóm học sinh phỏng vấn, ghi chép trực tiếp cùng nghệ nhân đan lát tại nhà"
+    },
+    {
+      url: "assets/images/khaosatcuahocsinh2.jpg",
+      caption: "Nhóm học sinh phỏng vấn chủ cơ sở sản xuất đũa tre, luồng tại xưởng"
+    },
+    {
+      url: "assets/images/khaosatcuahocsinh3.jpg",
+      caption: "Học sinh trao đổi và khảo sát thực tế tại hộ làm nghề địa phương"
+    }
   ]
 };

@@ -118,7 +118,12 @@ window.DATA_CRAFTS = [
         tieuDe: "Phân loại, đánh bóng và bó sản phẩm",
         moTa:
           "Người thợ kiểm tra từng chiếc để loại bỏ chiếc cong vênh, đánh bóng nhẹ cho mịn tay, ghép thành từng đôi đều màu rồi bó thành chục (10 đôi) và gắn nhãn giới thiệu.",
-        images: []
+        images: [
+          {
+            url: "assets/images/luongbuoc6.JPG",
+            caption: "Phân loại, sắp đều và bó chặt các bó đũa hoàn thiện tại xưởng"
+          }
+        ]
       }
     ]
   },
@@ -142,7 +147,7 @@ window.DATA_CRAFTS = [
       "Nan phải được chẻ mỏng đều tay, cạo sạch xơ để khi đan khít mặt mà không gãy gập. Với chiếc gùi hay rổ bền nhiều năm, người thợ thường gác lên gác bếp hun khói tự nhiên để nan lên màu nâu bóng đẹp và chống mối mọt.",
     videoEmbedUrl: "",
     ghiChuVideo: "Video tư liệu nghệ nhân đan gùi, rổ, rá truyền thống (đang cập nhật).",
-    anhDaiDien: "",
+    anhDaiDien: "assets/images/anhdaidiendanlat.jpg",
 
     quyTrinh: [
       {
@@ -175,7 +180,12 @@ window.DATA_CRAFTS = [
         tieuDe: "Bắt đáy và tạo hoa văn truyền thống",
         moTa:
           "Người thợ đan phần đáy trước bằng các kiểu đan quen thuộc (đan lóng mốt, lóng đôi hoặc đan mắt cáo), đảm bảo đáy chắc chắn và cân đối.",
-        images: []
+        images: [
+          {
+            url: "assets/images/danlatbuoc4.jpg",
+            caption: "Nghệ nhân đan bắt đáy và tạo mắt nan thủ công từ nan giang, tre"
+          }
+        ]
       },
       {
         id: "dan-b5",
