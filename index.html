@@ -211,14 +211,11 @@
 
     // 2. Tự động đếm số liệu thống kê từ 3 tệp dữ liệu
     function hienThiThongKe() {
-      var tongSoBuoc = 0;
-      (window.DATA_CRAFTS || []).forEach(function (nghe) {
-        tongSoBuoc += (nghe.quyTrinh || []).length;
-      });
+      var soBuocQuyTrinh = 6;
 
       document.getElementById("vung-thong-ke").innerHTML =
         '<div class="stat-card"><div class="stat-number">' + (window.DATA_CRAFTS || []).length + '</div><div class="stat-label">Nhóm nghề truyền thống</div></div>' +
-        '<div class="stat-card"><div class="stat-number">' + tongSoBuoc + '</div><div class="stat-label">Bước quy trình đã số hóa</div></div>' +
+        '<div class="stat-card"><div class="stat-number">' + soBuocQuyTrinh + '</div><div class="stat-label">Bước quy trình đã số hóa</div></div>' +
         '<div class="stat-card"><div class="stat-number">' + (window.DATA_ARTISANS || []).length + '</div><div class="stat-label">Điểm hộ nghề trên bản đồ</div></div>' +
         '<div class="stat-card"><div class="stat-number">' + (window.DATA_PRODUCTS || []).length + '</div><div class="stat-label">Sản phẩm gắn mã QR</div></div>';
     }
