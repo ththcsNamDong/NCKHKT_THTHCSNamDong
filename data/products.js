@@ -45,7 +45,12 @@ window.DATA_PRODUCTS = [
     giaTri:
       "Chiếc gùi là hình ảnh quen thuộc gắn với lao động miền núi của đồng bào địa phương, kết tinh sự khéo léo và kinh nghiệm đan lát truyền đời của nghệ nhân xã Thiên Phủ.",
     moTaNgan: "Giới thiệu đặc điểm, công dụng, hình ảnh và thông tin chiếc gùi truyền thống đan tay tỉ mỉ từ tre, giang và mây rừng.",
-    images: []
+    images: [
+      {
+        url: "assets/images/sanphamgui.jpg",
+        caption: "Chiếc gùi truyền thống đan tay từ nan tre, giang với nẹp khung chắc chắn"
+      }
+    ]
   },
   {
     id: "sp-ro-ra",
