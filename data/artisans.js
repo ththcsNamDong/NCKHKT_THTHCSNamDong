@@ -29,7 +29,7 @@ window.DATA_ARTISANS = [
   {
     id: "ho-03",
     craftId: "dan-lat",
-    tenNgheNhan: "Nghệ nhân đan gùi mẫu số 1",
+    tenNgheNhan: "Nghệ Nhân",
     thonBan: "Thôn Nam Động, xã Thiên Phủ",
     kinhNghiem: "Hơn 30 năm giữ nghề đan lát",
     lat: 20.3752,

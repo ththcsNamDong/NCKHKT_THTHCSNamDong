@@ -9,6 +9,9 @@
    ============================================================================ */
 
 var danhSachAnhHienTai = [];
+// Tạm ẩn khối "Truy xuất nguồn gốc & Người làm nghề" trên trang chi tiết sản phẩm.
+// Khi cần bật lại, chỉ cần đổi false thành true.
+var HIEN_THI_TRUY_XUAT_NGUON_GOC = false;
 
 /* ----------------------------------------------------------------------------
    HÀM 1: khoiTaoTrangChiTiet()
@@ -144,8 +147,8 @@ function veNoiDungChiTiet(sp) {
     "</div>" +
     "</div>" +
 
-    // Khối truy xuất nguồn gốc & Bản đồ mini
-    (ngheNhan
+    // Khối truy xuất nguồn gốc & Bản đồ mini (tạm ẩn khi HIEN_THI_TRUY_XUAT_NGUON_GOC = false)
+    (HIEN_THI_TRUY_XUAT_NGUON_GOC && ngheNhan
       ? '<section class="traceability-box">' +
         '<span class="section-kicker">Hộ chiếu số của sản phẩm</span>' +
         '<h2 style="margin-bottom:14px;">Truy xuất nguồn gốc &amp; Người làm nghề</h2>' +
@@ -179,8 +182,8 @@ function veNoiDungChiTiet(sp) {
   // 4. Vẽ mã QR trỏ đúng vào trang hiện tại
   taoMaQrChoTrang();
 
-  // 5. Vẽ bản đồ mini Leaflet nếu có thông tin hộ sản xuất
-  if (ngheNhan && window.L) {
+  // 5. Vẽ bản đồ mini Leaflet nếu đang bật khối truy xuất và có thông tin hộ sản xuất
+  if (HIEN_THI_TRUY_XUAT_NGUON_GOC && ngheNhan && window.L) {
     veBanDoMini(ngheNhan);
   }
 }
