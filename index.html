@@ -238,9 +238,12 @@
       var linkHienThi = duongDanCoDinh !== "" ? duongDanCoDinh : duongDanThu;
 
       var nutAdmin = '<button type="button" class="btn btn-outline btn-sm" onclick="danThuLinkVideo()">🔗 Dán link YouTube xem thử ngay</button>';
+      var tieuDeKhungVideo = linkHienThi
+        ? (cauHinh.tieuDe || "Thước phim giới thiệu nghề truyền thống & sản phẩm Nam Động")
+        : "Video quảng bá sản phẩm đang được hoàn thiện";
       var khungVideo = taoKhungVideo(
         linkHienThi,
-        "Video quảng bá sản phẩm đang được hoàn thiện",
+        tieuDeKhungVideo,
         "Thước phim giới thiệu sản phẩm thủ công Nam Động – Thiên Phủ sẽ sớm được đăng tải tại đây.",
         nutAdmin
       );

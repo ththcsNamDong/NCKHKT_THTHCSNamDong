@@ -364,26 +364,65 @@ function taoKhungChoAnh(tieuDe, goiYAdmin, targetKey) {
 }
 
 /* ----------------------------------------------------------------------------
-   HÀM: chuyenLinkYoutubeSangEmbed(duongDan)
-   Nhiệm vụ: Đổi mọi dạng link YouTube (watch?v=..., youtu.be/..., shorts/...)
-             sang đường dẫn nhúng chuẩn để phát được trong <iframe>.
+   HÀM: layMaVideoYoutube(duongDan) & chuyenLinkYoutubeSangEmbed(duongDan)
+   Nhiệm vụ: Tách mã video YouTube từ mọi dạng link (watch?v=..., youtu.be/...,
+             shorts/..., embed/...) và chuyển sang đường dẫn nhúng chuẩn.
    ---------------------------------------------------------------------------- */
-function chuyenLinkYoutubeSangEmbed(duongDan) {
+function layMaVideoYoutube(duongDan) {
   if (!duongDan) return "";
   var link = duongDan.trim();
-  if (link.indexOf("youtube.com/embed/") !== -1) return link;
-
   var khop =
     link.match(/[?&]v=([a-zA-Z0-9_-]{6,})/) ||
-    link.match(/(?:youtu\.be\/|youtube\.com\/shorts\/)([a-zA-Z0-9_-]{6,})/);
+    link.match(/(?:youtu\.be\/|youtube\.com\/shorts\/|youtube\.com\/embed\/)([a-zA-Z0-9_-]{6,})/);
 
-  return khop ? "https://www.youtube.com/embed/" + khop[1] : "";
+  return khop ? khop[1] : "";
+}
+
+function chuyenLinkYoutubeSangEmbed(duongDan) {
+  var maVideo = layMaVideoYoutube(duongDan);
+  return maVideo ? "https://www.youtube.com/embed/" + maVideo : "";
+}
+
+/* ----------------------------------------------------------------------------
+   HÀM: phatVideoYoutubeFacade(nutBam)
+   Nhiệm vụ: Khi người dùng bấm nút Play trên khung xem trước tùy chỉnh, nạp
+             trình phát YouTube và tự động phát ngay lập tức.
+   ---------------------------------------------------------------------------- */
+function phatVideoYoutubeFacade(nutBam) {
+  if (!nutBam) return;
+  var khung = nutBam.parentElement;
+  var maVideo = nutBam.getAttribute("data-yt-id") || "";
+  var tieuDe = nutBam.getAttribute("data-yt-title") || "Video";
+  if (!khung || !maVideo) return;
+
+  var iframe = document.createElement("iframe");
+  iframe.src = "https://www.youtube.com/embed/" + encodeURIComponent(maVideo) + "?autoplay=1&rel=0";
+  iframe.title = tieuDe;
+  iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+  iframe.allowFullscreen = true;
+
+  khung.innerHTML = "";
+  khung.appendChild(iframe);
+}
+
+/* ----------------------------------------------------------------------------
+   HÀM: kiemTraAnhThumbnailYoutube(theAnh, maVideo)
+   Nhiệm vụ: Nếu video không có ảnh maxresdefault (YouTube trả ảnh 120x90) thì
+             tự động chuyển sang hqdefault.jpg để luôn hiển thị rõ đẹp.
+   ---------------------------------------------------------------------------- */
+function kiemTraAnhThumbnailYoutube(theAnh, maVideo) {
+  if (!theAnh || !maVideo || theAnh.getAttribute("data-fallback-done") === "1") return;
+  if (theAnh.naturalWidth <= 120) {
+    theAnh.setAttribute("data-fallback-done", "1");
+    theAnh.src = "https://i.ytimg.com/vi/" + encodeURIComponent(maVideo) + "/hqdefault.jpg";
+  }
 }
 
 /* ----------------------------------------------------------------------------
    HÀM: taoKhungVideo(duongDan, tieuDe, moTaCho, nutAdminHtml)
    Nhiệm vụ: Hàm dùng chung vẽ video cho cả Trang chủ và Trang Tri thức nghề:
-             - Link YouTube -> phát bằng <iframe>
+             - Link YouTube -> hiển thị ảnh xem trước + chỉ hiện tiêu đề + nút Play
+               (ẩn hoàn toàn avatar/tên kênh trước khi bấm phát)
              - Tệp .mp4/.webm -> phát bằng <video controls>
              - Để trống -> hiện khung chờ đẹp (chỉ hiện nút thử link khi là Admin)
    ---------------------------------------------------------------------------- */
@@ -405,12 +444,20 @@ function taoKhungVideo(duongDan, tieuDe, moTaCho, nutAdminHtml) {
     );
   }
 
-  var linkYoutubeEmbed = chuyenLinkYoutubeSangEmbed(link);
-  if (linkYoutubeEmbed !== "") {
+  var maYoutube = layMaVideoYoutube(link);
+  if (maYoutube !== "") {
+    var tieuDeAnToan = escapeHtml(tieuDe || "Video giới thiệu");
+    var maAnToan = escapeHtml(maYoutube);
     return (
       '<div class="video-box">' +
-      '<iframe src="' + escapeHtml(linkYoutubeEmbed) + '" title="' + escapeHtml(tieuDe || "Video") + '" ' +
-      'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>' +
+      '<button type="button" class="video-facade" data-yt-id="' + maAnToan + '" data-yt-title="' + tieuDeAnToan + '" ' +
+      'aria-label="Phát video: ' + tieuDeAnToan + '" onclick="phatVideoYoutubeFacade(this)">' +
+      '<img class="video-facade-thumb" src="https://i.ytimg.com/vi/' + maAnToan + '/maxresdefault.jpg" alt="' + tieuDeAnToan + '" ' +
+      'onload="kiemTraAnhThumbnailYoutube(this, \'' + maAnToan + '\')" ' +
+      'onerror="this.setAttribute(\'data-fallback-done\',\'1\'); this.src=\'https://i.ytimg.com/vi/' + maAnToan + '/hqdefault.jpg\';">' +
+      '<div class="video-facade-title">' + tieuDeAnToan + "</div>" +
+      '<span class="video-facade-play" aria-hidden="true">▶</span>' +
+      "</button>" +
       "</div>"
     );
   }
