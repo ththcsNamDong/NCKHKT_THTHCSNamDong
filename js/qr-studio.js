@@ -1,6 +1,6 @@
 /* ============================================================================
    TỆP: js/qr-studio.js
-   NHIỆM VỤ: Tạo đúng bộ 5 mã QR liên kết của dự án theo bảng nội dung chuẩn,
+   NHIỆM VỤ: Tạo đúng bộ 4 mã QR liên kết của dự án theo bảng nội dung chuẩn,
              cho phép đổi đường dẫn web gốc, tải từng ảnh QR (.png) hoặc in A4.
 
    CÁCH THÊM / SỬA MÃ QR: Chỉ cần chỉnh trực tiếp trong mảng DANH_SACH_MA_QR bên dưới.
@@ -29,24 +29,17 @@ var DANH_SACH_MA_QR = [
     tenTepTai: "QR_03_San_Pham_Gui.png"
   },
   {
-    id: "sp-diu",
-    tenHienThi: "Sản phẩm địu",
-    mucDich: "Giới thiệu đặc điểm, cách sử dụng và giá trị của sản phẩm",
-    duongDanCon: "product-detail.html?id=sp-diu",
-    tenTepTai: "QR_04_San_Pham_Diu.png"
-  },
-  {
     id: "sp-ro-ra",
     tenHienThi: "Sản phẩm rổ, rá",
     mucDich: "Giới thiệu hình ảnh, công dụng và tư liệu nghề đan rổ, rá",
     duongDanCon: "product-detail.html?id=sp-ro-ra",
-    tenTepTai: "QR_05_San_Pham_Ro_Ra.png"
+    tenTepTai: "QR_04_San_Pham_Ro_Ra.png"
   }
 ];
 
 /* ----------------------------------------------------------------------------
    HÀM 1: khoiTaoXuongQr()
-   Nhiệm vụ: Kiểm tra quyền Admin, tự lấy đường dẫn gốc hiện tại và vẽ 5 mã QR.
+   Nhiệm vụ: Kiểm tra quyền Admin, tự lấy đường dẫn gốc hiện tại và vẽ 4 mã QR.
    ---------------------------------------------------------------------------- */
 function khoiTaoXuongQr() {
   khoiTaoKhungTrang("qr");
@@ -63,7 +56,7 @@ function khoiTaoXuongQr() {
 
   veTatCaTemQr(duongDanMacDinh);
 
-  // Nút cập nhật lại toàn bộ 5 mã QR khi đổi sang tên miền khác (VD: tài khoản dự thi)
+  // Nút cập nhật lại toàn bộ 4 mã QR khi đổi sang tên miền khác (VD: tài khoản dự thi)
   document.getElementById("nut-cap-nhat-qr").addEventListener("click", function () {
     var gocMoi = oNhap.value.trim();
     if (gocMoi !== "" && !gocMoi.endsWith("/")) {
@@ -71,7 +64,7 @@ function khoiTaoXuongQr() {
       oNhap.value = gocMoi;
     }
     veTatCaTemQr(gocMoi || duongDanMacDinh);
-    hienThongBao("Đã cập nhật bộ 5 mã QR theo đường dẫn mới!");
+    hienThongBao("Đã cập nhật bộ 4 mã QR theo đường dẫn mới!");
   });
 
   // Nút gọi hộp thoại in khổ A4 của trình duyệt

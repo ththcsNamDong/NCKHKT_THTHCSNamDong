@@ -2,7 +2,7 @@
    TỆP: data/crafts.js
    NHIỆM VỤ: Lưu kho tri thức về 2 nhóm nghề truyền thống tại địa phương:
              1) Nghề sản xuất đũa từ tre, luồng
-             2) Nghề đan lát truyền thống (gùi, địu, rổ, rá...)
+             2) Nghề đan lát truyền thống (gùi, rổ, rá...)
 
    CÁCH THÊM ẢNH CHO TỪNG BƯỚC QUY TRÌNH:
    - Cách 1 (Nhanh nhất): Vào trang "Quản lý ảnh" ngay trên web và chọn ảnh từ máy.
@@ -135,9 +135,9 @@ window.DATA_CRAFTS = [
     mauNhan: "#b86b35", // Màu nâu mây đan (dùng cho nhãn và ghim bản đồ)
     bieuTuong: "🧺",
     moTaNgan:
-      "Nghệ thuật chẻ nan và đan tay tinh xảo tạo ra những sản phẩm bền đẹp như gùi, địu, rổ, rá... mang đậm dấu ấn văn hóa sinh hoạt và lao động vùng cao.",
+      "Nghệ thuật chẻ nan và đan tay tinh xảo tạo ra những sản phẩm bền đẹp như gùi, rổ, rá... mang đậm dấu ấn văn hóa sinh hoạt và lao động vùng cao.",
     lichSu:
-      "Nghề đan lát truyền thống tại Nam Động, xã Thiên Phủ được lưu truyền qua nhiều thế hệ bằng hình thức cầm tay chỉ việc trong gia đình. Những chiếc gùi lên nương, chiếc địu, rổ rá dùng trong bếp không chỉ là công cụ lao động quen thuộc mà còn chứa đựng óc thẩm mỹ và kinh nghiệm sống hài hòa với thiên nhiên của người dân bản địa.",
+      "Nghề đan lát truyền thống tại Nam Động, xã Thiên Phủ được lưu truyền qua nhiều thế hệ bằng hình thức cầm tay chỉ việc trong gia đình. Những chiếc gùi lên nương, rổ rá dùng trong bếp không chỉ là công cụ lao động quen thuộc mà còn chứa đựng óc thẩm mỹ và kinh nghiệm sống hài hòa với thiên nhiên của người dân bản địa.",
     nguyenLieu: [
       "Cây giang, tre, nứa dẻo dai dùng để chẻ nan đan thân sản phẩm.",
       "Dây mây rừng chắc bền dùng để buộc, nẹp và cạp vành miệng gùi, rổ, rá.",
@@ -163,7 +163,7 @@ window.DATA_CRAFTS = [
         buocSo: 2,
         tieuDe: "Cắt ống và chẻ nan theo từng loại sản phẩm",
         moTa:
-          "Tùy sản phẩm là gùi, địu, rổ hay rá mà người thợ đo chiều dài ống và chẻ bản nan to hoặc nhỏ khác nhau cho phù hợp với độ chịu lực.",
+          "Tùy sản phẩm là gùi, rổ hay rá mà người thợ đo chiều dài ống và chẻ bản nan to hoặc nhỏ khác nhau cho phù hợp với độ chịu lực.",
         images: []
       },
       {

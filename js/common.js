@@ -151,7 +151,7 @@ function veThanhTrangThaiAdmin() {
     "<span>🔐 <strong>Đang ở chế độ Quản trị (Admin)</strong> — Các nút thêm ảnh &amp; xưởng in QR đang được bật.</span>" +
     '<div class="admin-bar-actions">' +
     '<a href="qr/index.html">🏷️ 2 Mã QR chính</a>' +
-    '<a href="qr-studio.html">🖨️ Bộ 5 mã QR</a>' +
+    '<a href="qr-studio.html">🖨️ Bộ 4 mã QR</a>' +
     '<a href="media-manager.html">📷 Quản lý ảnh</a>' +
     '<button type="button" onclick="thoatCheDoQuanTri()">👁️ Xem bản Người dùng</button>' +
     "</div>" +
@@ -184,7 +184,7 @@ function veThanhDieuHuong(trangHienTai, laAdmin) {
   if (laAdmin) {
     danhSachMenu.splice(4, 0,
       { id: "qr-links", ten: "2 Mã QR chính", link: "qr/index.html" },
-      { id: "qr", ten: "Bộ 5 mã QR", link: "qr-studio.html" },
+      { id: "qr", ten: "Bộ 4 mã QR", link: "qr-studio.html" },
       { id: "media", ten: "Thêm ảnh", link: "media-manager.html" }
     );
   }
@@ -247,7 +247,7 @@ function veChanTrang(laAdmin) {
 
   var htmlCotPhai = laAdmin
     ? '<li><a href="qr/index.html">Quản lý 2 Mã QR chính (thư mục qr/)</a></li>' +
-      '<li><a href="qr-studio.html">Xưởng tạo &amp; in bộ 5 mã QR chi tiết</a></li>' +
+      '<li><a href="qr-studio.html">Xưởng tạo &amp; in bộ 4 mã QR chi tiết</a></li>' +
       '<li><a href="media-manager.html">Thêm / Quản lý ảnh tư liệu</a></li>' +
       '<li><a href="about.html">Giới thiệu dự án KHKT</a></li>'
     : '<li><a href="about.html">Giới thiệu dự án KHKT</a></li>' +

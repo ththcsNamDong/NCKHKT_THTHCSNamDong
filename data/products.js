@@ -4,8 +4,7 @@
              Xã Thiên Phủ theo đúng bảng nội dung dự án:
              1) Sản phẩm đũa tre/luồng (sp-dua)
              2) Sản phẩm gùi (sp-gui)
-             3) Sản phẩm địu (sp-diu)
-             4) Sản phẩm rổ, rá (sp-ro-ra)
+             3) Sản phẩm rổ, rá (sp-ro-ra)
 
    CÁCH THÊM 1 SẢN PHẨM MỚI (CHỈ CẦN LÀM 3 BƯỚC):
    1. Sao chép 1 khối từ dấu { đến dấu }, bên dưới và dán vào cuối danh sách.
@@ -41,20 +40,6 @@ window.DATA_PRODUCTS = [
     giaTri:
       "Chiếc gùi là hình ảnh quen thuộc gắn với lao động miền núi của đồng bào địa phương, kết tinh sự khéo léo và kinh nghiệm đan lát truyền đời của nghệ nhân xã Thiên Phủ.",
     moTaNgan: "Giới thiệu đặc điểm, công dụng, hình ảnh và thông tin chiếc gùi truyền thống đan tay tỉ mỉ từ tre, giang và mây rừng.",
-    images: []
-  },
-  {
-    id: "sp-diu",
-    craftId: "dan-lat",
-    artisanId: "ho-03",
-    tenSanPham: "Sản phẩm địu",
-    chatLieu: "Nan giang dẻo vót mịn và dây mây rừng bền chắc",
-    dacDiem: "Trọng lượng nhẹ, dáng gọn ôm lưng, nan chuốt mịn không xơ, quai đeo êm và chắc chắn.",
-    congDung: "Thuận tiện mang đồ nhẹ, nông sản trên các triền dốc hoặc dùng trong hoạt động trải nghiệm, giới thiệu văn hóa địa phương.",
-    cachSuDung: "Điều chỉnh dây quai vừa vặn với vai để phân tán trọng lượng đều trên lưng; treo nơi thoáng mát sau khi sử dụng.",
-    giaTri:
-      "Phản ánh sự sáng tạo thích nghi với địa hình đồi núi của người dân Nam Động – xã Thiên Phủ, vừa hữu ích trong lao động vừa mang giá trị văn hóa cộng đồng đặc sắc.",
-    moTaNgan: "Giới thiệu đặc điểm, cách sử dụng và giá trị văn hóa – đời sống của sản phẩm địu thủ công truyền thống.",
     images: []
   },
   {
