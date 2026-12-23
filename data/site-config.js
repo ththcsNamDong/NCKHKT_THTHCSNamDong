@@ -41,7 +41,7 @@ window.SITE_CONFIG = {
   //     (Ví dụ: "assets/videos/quang_ba_nam_dong.mp4")
   //   - Để rỗng "" nếu chưa quay xong video (trang web sẽ tự hiển thị khung chờ gọn đẹp).
   videoQuangBaTrangChu: {
-    duongDan: "https://youtu.be/mAf6fBBH0bc",
+    duongDan: "https://youtu.be/q9LXHkZ-RmU",
     tieuDe: "Thước phim giới thiệu nghề truyền thống & sản phẩm Nam Động",
     moTa: "Cùng lắng nghe câu chuyện giữ nghề của bà con xã Thiên Phủ và khám phá sự tỉ mỉ đằng sau mỗi bó đũa luồng, chiếc gùi, rổ, rá thủ công mộc mạc.",
     diemNoiBat: [
