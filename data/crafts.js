@@ -35,7 +35,7 @@ window.DATA_CRAFTS = [
     videoEmbedUrl: "",
     ghiChuVideo: "Video tư liệu quy trình làm đũa tre, luồng tại địa phương (đang cập nhật).",
     // Ảnh đại diện nhóm nghề (để rỗng "" sẽ tự hiển thị khung chờ ảnh)
-    anhDaiDien: "",
+    anhDaiDien: "assets/images/sanphamduatreluong.jpg",
 
     // CÁC BƯỚC TRONG QUY TRÌNH CHẾ TÁC (Mỗi bước có thể chứa 0, 1 hoặc nhiều ảnh)
     quyTrinh: [
