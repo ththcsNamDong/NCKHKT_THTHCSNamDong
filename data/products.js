@@ -26,7 +26,12 @@ window.DATA_PRODUCTS = [
       "Gắn bó với đời sống sinh hoạt hằng ngày của bà con Nam Động – xã Thiên Phủ, góp phần tận dụng nguồn nguyên liệu tre luồng bản địa và duy trì sinh kế bền vững.",
     moTaNgan: "Đũa làm từ phần cật tre, luồng già tự nhiên, trải qua 6 công đoạn thủ công từ chọn cây, chẻ nan, chuốt tròn đến phơi nắng.",
     // Danh sách ảnh sản phẩm (có thể thêm trực tiếp tại mục Quản lý ảnh khi bật Admin)
-    images: []
+    images: [
+      {
+        url: "assets/images/sanphamduatreluong.jpg",
+        caption: "Sản phẩm đũa tre, luồng thủ công tự nhiên đựng trong ống đan nan"
+      }
+    ]
   },
   {
     id: "sp-gui",
@@ -54,6 +59,11 @@ window.DATA_PRODUCTS = [
     giaTri:
       "Vật dụng thân thuộc trong căn bếp truyền thống, thay thế đồ nhựa dùng một lần bằng chất liệu tre nứa tự nhiên thân thiện với môi trường.",
     moTaNgan: "Giới thiệu hình ảnh, công dụng và tư liệu nghề đan rổ, rá truyền thống bền đẹp, gần gũi với đời sống gia đình.",
-    images: []
+    images: [
+      {
+        url: "assets/images/sanphamrora.jpg",
+        caption: "Bộ sản phẩm rổ, rá, mẹt đan tay từ nan tre, giang và vành mây"
+      }
+    ]
   }
 ];
