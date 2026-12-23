@@ -14,7 +14,7 @@ window.DATA_ARTISANS = [
   {
     id: "ho-01",
     craftId: "dua-tre-luong",
-    tenNgheNhan: "Hộ sản xuất đũa tre mẫu số 1",
+    tenNgheNhan: "Hộ Sản Xuất",
     thonBan: "Thôn Nam Động, xã Thiên Phủ",
     kinhNghiem: "Hơn 15 năm gắn bó với nghề",
     // Tọa độ mẫu tại khu vực xã Thiên Phủ (cập nhật lại bằng GPS thực tế sau khảo sát)
