@@ -44,7 +44,6 @@ window.SITE_CONFIG = {
     duongDan: "https://youtu.be/mAf6fBBH0bc",
     tieuDe: "Thước phim giới thiệu nghề truyền thống & sản phẩm Nam Động",
     moTa: "Cùng lắng nghe câu chuyện giữ nghề của bà con xã Thiên Phủ và khám phá sự tỉ mỉ đằng sau mỗi bó đũa luồng, chiếc gùi, địu, rổ, rá thủ công mộc mạc.",
-    thoiLuong: "Dự kiến 1 – 2 phút",
     diemNoiBat: [
       "Nguyên liệu tre, luồng, mây rừng khai thác tự nhiên tại địa phương.",
       "Quy trình chế tác thủ công tỉ mỉ, phơi nắng tự nhiên, an toàn cho sức khỏe.",
