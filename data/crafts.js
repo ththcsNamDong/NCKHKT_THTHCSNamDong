@@ -145,8 +145,8 @@ window.DATA_CRAFTS = [
     ],
     biQuyetNghe:
       "Nan phải được chẻ mỏng đều tay, cạo sạch xơ để khi đan khít mặt mà không gãy gập. Với chiếc gùi hay rổ bền nhiều năm, người thợ thường gác lên gác bếp hun khói tự nhiên để nan lên màu nâu bóng đẹp và chống mối mọt.",
-    videoEmbedUrl: "",
-    ghiChuVideo: "Video tư liệu nghệ nhân đan gùi, rổ, rá truyền thống (đang cập nhật).",
+    videoEmbedUrl: "https://youtu.be/q9LXHkZ-RmU",
+    ghiChuVideo: "Video tư liệu nghệ nhân đan gùi, rổ, rá truyền thống.",
     anhDaiDien: "assets/images/anhdaidiendanlat.jpg",
 
     quyTrinh: [
