@@ -32,8 +32,8 @@ window.DATA_CRAFTS = [
     biQuyetNghe:
       "Kinh nghiệm quan trọng nhất nằm ở khâu chọn đúng độ già của cây luồng và phơi đủ nắng. Đũa vót đều tay, lấy phần cật cứng thì khi dùng không bị xơ, giữ được độ bóng tự nhiên và rất ít bị ẩm mốc.",
     // Đường dẫn video YouTube nhúng (dạng https://www.youtube.com/embed/MA_VIDEO), để rỗng "" nếu chưa có video
-    videoEmbedUrl: "",
-    ghiChuVideo: "Video tư liệu quy trình làm đũa tre, luồng tại địa phương (đang cập nhật).",
+    videoEmbedUrl: "https://youtu.be/q9LXHkZ-RmU",
+    ghiChuVideo: "Video tư liệu quy trình làm đũa tre, luồng tại địa phương.",
     // Ảnh đại diện nhóm nghề (để rỗng "" sẽ tự hiển thị khung chờ ảnh)
     anhDaiDien: "assets/images/sanphamduatreluong.jpg",
 
