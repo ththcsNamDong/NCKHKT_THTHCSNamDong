@@ -156,7 +156,20 @@ window.DATA_CRAFTS = [
         tieuDe: "Chọn nguyên liệu tre, giang và mây rừng",
         moTa:
           "Chọn cây giang, nứa không quá non cũng không quá già để nan có độ dẻo cao; chuẩn bị thêm dây mây rừng đã tuốt sạch gai để buộc vành.",
-        images: []
+        images: [
+          {
+            url: "assets/images/luongbuoc1anh1.JPG",
+            caption: "Vận chuyển nguyên liệu tre, luồng sau khi khai thác về địa phương"
+          },
+          {
+            url: "assets/images/luongbuoc1anh2.JPG",
+            caption: "Tập kết nguyên liệu tre, luồng phục vụ sơ chế"
+          },
+          {
+            url: "assets/images/luongbuoc1anh3.JPG",
+            caption: "Chọn lọc và phân loại thân cây đủ tuổi trước khi cắt ống"
+          }
+        ]
       },
       {
         id: "dan-b2",
@@ -164,7 +177,12 @@ window.DATA_CRAFTS = [
         tieuDe: "Cắt ống và chẻ nan theo từng loại sản phẩm",
         moTa:
           "Tùy sản phẩm là gùi, rổ hay rá mà người thợ đo chiều dài ống và chẻ bản nan to hoặc nhỏ khác nhau cho phù hợp với độ chịu lực.",
-        images: []
+        images: [
+          {
+            url: "assets/images/luongbuoc2.JPG",
+            caption: "Cắt ống tre, luồng theo chiều dài phù hợp từng loại sản phẩm"
+          }
+        ]
       },
       {
         id: "dan-b3",
@@ -201,7 +219,12 @@ window.DATA_CRAFTS = [
         tieuDe: "Cạp vành, buộc mây và hoàn thiện sản phẩm",
         moTa:
           "Dùng khung tre cứng kẹp miệng sản phẩm rồi quấn chặt bằng dây mây rừng. Nhiều hộ còn hong khói nhẹ giúp sản phẩm lên màu nâu óng và bền đẹp lâu dài.",
-        images: []
+        images: [
+          {
+            url: "assets/images/sanphamrora.jpg",
+            caption: "Sản phẩm rổ, rá, mẹt sau khi cạp vành, buộc mây và hoàn thiện"
+          }
+        ]
       }
     ]
   }
